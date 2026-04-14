@@ -1,10 +1,14 @@
-📊 Personal Finance & Expense Management System
+📊 Personal Finance Dashboard
 
 🚀 Project Overview
 
 This project is an advanced Excel-based financial dashboard designed to track income, expenses, savings, and overall financial health. It provides clear, data-driven insights to help individuals make better financial decisions and manage their money effectively.
 
 ---
+<img width="1536" height="1024" alt="Screenshots_dashboard" src="https://github.com/user-attachments/assets/72c2054d-6447-47bf-acae-d5c5a57fdb2c" />
+
+---
+
 
 🎯 Objective
 
@@ -105,14 +109,7 @@ The dashboard is designed in a clean, corporate layout:
 - Some categories show overspending, highlighting areas for cost control
 - Overall financial performance is stable with positive savings
 
----
-
-
-🖼️ Dashboard Preview
-<img width="1536" height="1024" alt="Screenshots_dashboard" src="https://github.com/user-attachments/assets/8d7124a1-7124-4859-8a0a-6aefd753582f" />
-
-
----
+-----
 
 💡 Business Value
 
