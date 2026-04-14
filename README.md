@@ -1,13 +1,28 @@
 📊 Personal Finance Dashboard
 
+
+
 🚀 Project Overview
 
-This project is an advanced Excel-based financial dashboard designed to track income, expenses, savings, and overall financial health. It provides clear, data-driven insights to help individuals make better financial decisions and manage their money effectively.
+This project is an advanced Excel-based financial dashboard designed to track income, expenses, savings, and overall financial health. 
+
+It provides clear, data-driven insights to help individuals:
+- Make better financial decisions
+- Monitor spending behavior
+- Improve savings efficiency
 
 ---
 <img width="1536" height="1024" alt="Screenshots_dashboard" src="https://github.com/user-attachments/assets/72c2054d-6447-47bf-acae-d5c5a57fdb2c" />
 
 ---
+⭐ Project Highlights
+- Built a fully interactive Excel-based financial dashboard
+- Used Power Query for automated data cleaning
+- Designed KPI-driven financial tracking system
+- Created corporate-style dashboard layout
+- Delivered actionable financial insights
+
+-----
 
 
 🎯 Objective
@@ -50,6 +65,14 @@ The dataset contains 100+ financial transactions with the following fields:
 - Notes
 
 ---
+🚀 How to Use
+- Download the Excel file from the Excel/ folder
+- Open it using Microsoft Excel
+- Enable editing (and macros if required)
+- Use slicers to filter data (Month, Category, Payment Mode)
+- Analyze insights from the dashboard
+
+----
 
 📊 Key Features
 
