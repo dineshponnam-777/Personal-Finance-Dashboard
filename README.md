@@ -1,6 +1,6 @@
 📊 Personal Finance Dashboard
 
-
+<img width="1536" height="1024" alt="Screenshots_dashboard" src="https://github.com/user-attachments/assets/72c2054d-6447-47bf-acae-d5c5a57fdb2c" />
 
 🚀 Project Overview
 
@@ -12,9 +12,7 @@ It provides clear, data-driven insights to help individuals:
 - Improve savings efficiency
 
 ---
-<img width="1536" height="1024" alt="Screenshots_dashboard" src="https://github.com/user-attachments/assets/72c2054d-6447-47bf-acae-d5c5a57fdb2c" />
 
----
 ⭐ Project Highlights
 - Built a fully interactive Excel-based financial dashboard
 - Used Power Query for automated data cleaning
