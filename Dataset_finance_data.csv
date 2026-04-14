@@ -1,0 +1,101 @@
+Date,Month,Income_Source,Expense_Category,Expense_Type,Payment_Mode,Amount,Type,Savings,Budget,Budget_Remaining,Notes
+01-01-2025,Jan-25,Salary,Food,Fixed,UPI,1000,Expense,0,10000,5000,Sample Data
+02-01-2025,Jan-25,Salary,Rent,Variable,Cash,1010,Expense,0,10000,5000,Sample Data
+03-01-2025,Jan-25,Salary,Travel,Fixed,Credit Card,1020,Expense,0,10000,5000,Sample Data
+04-01-2025,Jan-25,Salary,Shopping,Variable,Bank Transfer,1030,Expense,0,10000,5000,Sample Data
+05-01-2025,Jan-25,Salary,EMI,Fixed,UPI,1040,Expense,0,10000,5000,Sample Data
+06-01-2025,Jan-25,Salary,Food,Variable,Cash,1050,Expense,0,10000,5000,Sample Data
+07-01-2025,Jan-25,Salary,Rent,Fixed,Credit Card,1060,Expense,0,10000,5000,Sample Data
+08-01-2025,Jan-25,Salary,Travel,Variable,Bank Transfer,1070,Expense,0,10000,5000,Sample Data
+09-01-2025,Jan-25,Salary,Shopping,Fixed,UPI,1080,Expense,0,10000,5000,Sample Data
+10-01-2025,Jan-25,Salary,EMI,Variable,Cash,1090,Expense,0,10000,5000,Sample Data
+11-01-2025,Jan-25,Salary,Food,Fixed,Credit Card,1100,Expense,0,10000,5000,Sample Data
+12-01-2025,Jan-25,Salary,Rent,Variable,Bank Transfer,1110,Expense,0,10000,5000,Sample Data
+13-01-2025,Jan-25,Salary,Travel,Fixed,UPI,1120,Expense,0,10000,5000,Sample Data
+14-01-2025,Jan-25,Salary,Shopping,Variable,Cash,1130,Expense,0,10000,5000,Sample Data
+15-01-2025,Jan-25,Salary,EMI,Fixed,Credit Card,1140,Expense,0,10000,5000,Sample Data
+16-01-2025,Jan-25,Salary,Food,Variable,Bank Transfer,1150,Expense,0,10000,5000,Sample Data
+17-01-2025,Jan-25,Salary,Rent,Fixed,UPI,1160,Expense,0,10000,5000,Sample Data
+18-01-2025,Jan-25,Salary,Travel,Variable,Cash,1170,Expense,0,10000,5000,Sample Data
+19-01-2025,Jan-25,Salary,Shopping,Fixed,Credit Card,1180,Expense,0,10000,5000,Sample Data
+20-01-2025,Jan-25,Salary,EMI,Variable,Bank Transfer,1190,Expense,0,10000,5000,Sample Data
+21-01-2025,Jan-25,Salary,Food,Fixed,UPI,1200,Expense,0,10000,5000,Sample Data
+22-01-2025,Jan-25,Salary,Rent,Variable,Cash,1210,Expense,0,10000,5000,Sample Data
+23-01-2025,Jan-25,Salary,Travel,Fixed,Credit Card,1220,Expense,0,10000,5000,Sample Data
+24-01-2025,Jan-25,Salary,Shopping,Variable,Bank Transfer,1230,Expense,0,10000,5000,Sample Data
+25-01-2025,Jan-25,Salary,EMI,Fixed,UPI,1240,Expense,0,10000,5000,Sample Data
+26-01-2025,Jan-25,Salary,Food,Variable,Cash,1250,Expense,0,10000,5000,Sample Data
+27-01-2025,Jan-25,Salary,Rent,Fixed,Credit Card,1260,Expense,0,10000,5000,Sample Data
+28-01-2025,Jan-25,Salary,Travel,Variable,Bank Transfer,1270,Expense,0,10000,5000,Sample Data
+29-01-2025,Jan-25,Salary,Shopping,Fixed,UPI,1280,Expense,0,10000,5000,Sample Data
+30-01-2025,Jan-25,Salary,EMI,Variable,Cash,1290,Expense,0,10000,5000,Sample Data
+31-01-2025,Jan-25,Salary,Food,Fixed,Credit Card,1300,Expense,0,10000,5000,Sample Data
+01-02-2025,Feb-25,Salary,Rent,Variable,Bank Transfer,1310,Expense,0,10000,5000,Sample Data
+02-02-2025,Feb-25,Salary,Travel,Fixed,UPI,1320,Expense,0,10000,5000,Sample Data
+03-02-2025,Feb-25,Salary,Shopping,Variable,Cash,1330,Expense,0,10000,5000,Sample Data
+04-02-2025,Feb-25,Salary,EMI,Fixed,Credit Card,1340,Expense,0,10000,5000,Sample Data
+05-02-2025,Feb-25,Salary,Food,Variable,Bank Transfer,1350,Expense,0,10000,5000,Sample Data
+06-02-2025,Feb-25,Salary,Rent,Fixed,UPI,1360,Expense,0,10000,5000,Sample Data
+07-02-2025,Feb-25,Salary,Travel,Variable,Cash,1370,Expense,0,10000,5000,Sample Data
+08-02-2025,Feb-25,Salary,Shopping,Fixed,Credit Card,1380,Expense,0,10000,5000,Sample Data
+09-02-2025,Feb-25,Salary,EMI,Variable,Bank Transfer,1390,Expense,0,10000,5000,Sample Data
+10-02-2025,Feb-25,Salary,Food,Fixed,UPI,1400,Expense,0,10000,5000,Sample Data
+11-02-2025,Feb-25,Salary,Rent,Variable,Cash,1410,Expense,0,10000,5000,Sample Data
+12-02-2025,Feb-25,Salary,Travel,Fixed,Credit Card,1420,Expense,0,10000,5000,Sample Data
+13-02-2025,Feb-25,Salary,Shopping,Variable,Bank Transfer,1430,Expense,0,10000,5000,Sample Data
+14-02-2025,Feb-25,Salary,EMI,Fixed,UPI,1440,Expense,0,10000,5000,Sample Data
+15-02-2025,Feb-25,Salary,Food,Variable,Cash,1450,Expense,0,10000,5000,Sample Data
+16-02-2025,Feb-25,Salary,Rent,Fixed,Credit Card,1460,Expense,0,10000,5000,Sample Data
+17-02-2025,Feb-25,Salary,Travel,Variable,Bank Transfer,1470,Expense,0,10000,5000,Sample Data
+18-02-2025,Feb-25,Salary,Shopping,Fixed,UPI,1480,Expense,0,10000,5000,Sample Data
+19-02-2025,Feb-25,Salary,EMI,Variable,Cash,1490,Expense,0,10000,5000,Sample Data
+20-02-2025,Feb-25,Salary,Food,Fixed,Credit Card,1500,Expense,0,10000,5000,Sample Data
+21-02-2025,Feb-25,Salary,Rent,Variable,Bank Transfer,1510,Expense,0,10000,5000,Sample Data
+22-02-2025,Feb-25,Salary,Travel,Fixed,UPI,1520,Expense,0,10000,5000,Sample Data
+23-02-2025,Feb-25,Salary,Shopping,Variable,Cash,1530,Expense,0,10000,5000,Sample Data
+24-02-2025,Feb-25,Salary,EMI,Fixed,Credit Card,1540,Expense,0,10000,5000,Sample Data
+25-02-2025,Feb-25,Salary,Food,Variable,Bank Transfer,1550,Expense,0,10000,5000,Sample Data
+26-02-2025,Feb-25,Salary,Rent,Fixed,UPI,1560,Expense,0,10000,5000,Sample Data
+27-02-2025,Feb-25,Salary,Travel,Variable,Cash,1570,Expense,0,10000,5000,Sample Data
+28-02-2025,Feb-25,Salary,Shopping,Fixed,Credit Card,1580,Expense,0,10000,5000,Sample Data
+01-03-2025,Mar-25,Salary,EMI,Variable,Bank Transfer,1590,Expense,0,10000,5000,Sample Data
+02-03-2025,Mar-25,Salary,Food,Fixed,UPI,1600,Expense,0,10000,5000,Sample Data
+03-03-2025,Mar-25,Salary,Rent,Variable,Cash,1610,Expense,0,10000,5000,Sample Data
+04-03-2025,Mar-25,Salary,Travel,Fixed,Credit Card,1620,Expense,0,10000,5000,Sample Data
+05-03-2025,Mar-25,Salary,Shopping,Variable,Bank Transfer,1630,Expense,0,10000,5000,Sample Data
+06-03-2025,Mar-25,Salary,EMI,Fixed,UPI,1640,Expense,0,10000,5000,Sample Data
+07-03-2025,Mar-25,Salary,Food,Variable,Cash,1650,Expense,0,10000,5000,Sample Data
+08-03-2025,Mar-25,Salary,Rent,Fixed,Credit Card,1660,Expense,0,10000,5000,Sample Data
+09-03-2025,Mar-25,Salary,Travel,Variable,Bank Transfer,1670,Expense,0,10000,5000,Sample Data
+10-03-2025,Mar-25,Salary,Shopping,Fixed,UPI,1680,Expense,0,10000,5000,Sample Data
+11-03-2025,Mar-25,Salary,EMI,Variable,Cash,1690,Expense,0,10000,5000,Sample Data
+12-03-2025,Mar-25,Salary,Food,Fixed,Credit Card,1700,Income,5000,10000,5000,Sample Data
+13-03-2025,Mar-25,Salary,Rent,Variable,Bank Transfer,1710,Income,5000,10000,5000,Sample Data
+14-03-2025,Mar-25,Salary,Travel,Fixed,UPI,1720,Income,5000,10000,5000,Sample Data
+15-03-2025,Mar-25,Salary,Shopping,Variable,Cash,1730,Income,5000,10000,5000,Sample Data
+16-03-2025,Mar-25,Salary,EMI,Fixed,Credit Card,1740,Income,5000,10000,5000,Sample Data
+17-03-2025,Mar-25,Salary,Food,Variable,Bank Transfer,1750,Income,5000,10000,5000,Sample Data
+18-03-2025,Mar-25,Salary,Rent,Fixed,UPI,1760,Income,5000,10000,5000,Sample Data
+19-03-2025,Mar-25,Salary,Travel,Variable,Cash,1770,Income,5000,10000,5000,Sample Data
+20-03-2025,Mar-25,Salary,Shopping,Fixed,Credit Card,1780,Income,5000,10000,5000,Sample Data
+21-03-2025,Mar-25,Salary,EMI,Variable,Bank Transfer,1790,Income,5000,10000,5000,Sample Data
+22-03-2025,Mar-25,Salary,Food,Fixed,UPI,1800,Income,5000,10000,5000,Sample Data
+23-03-2025,Mar-25,Salary,Rent,Variable,Cash,1810,Income,5000,10000,5000,Sample Data
+24-03-2025,Mar-25,Salary,Travel,Fixed,Credit Card,1820,Income,5000,10000,5000,Sample Data
+25-03-2025,Mar-25,Salary,Shopping,Variable,Bank Transfer,1830,Income,5000,10000,5000,Sample Data
+26-03-2025,Mar-25,Salary,EMI,Fixed,UPI,1840,Income,5000,10000,5000,Sample Data
+27-03-2025,Mar-25,Salary,Food,Variable,Cash,1850,Income,5000,10000,5000,Sample Data
+28-03-2025,Mar-25,Salary,Rent,Fixed,Credit Card,1860,Income,5000,10000,5000,Sample Data
+29-03-2025,Mar-25,Salary,Travel,Variable,Bank Transfer,1870,Income,5000,10000,5000,Sample Data
+30-03-2025,Mar-25,Salary,Shopping,Fixed,UPI,1880,Income,5000,10000,5000,Sample Data
+31-03-2025,Mar-25,Salary,EMI,Variable,Cash,1890,Income,5000,10000,5000,Sample Data
+01-04-2025,Apr-25,Salary,Food,Fixed,Credit Card,1900,Income,5000,10000,5000,Sample Data
+02-04-2025,Apr-25,Salary,Rent,Variable,Bank Transfer,1910,Income,5000,10000,5000,Sample Data
+03-04-2025,Apr-25,Salary,Travel,Fixed,UPI,1920,Income,5000,10000,5000,Sample Data
+04-04-2025,Apr-25,Salary,Shopping,Variable,Cash,1930,Income,5000,10000,5000,Sample Data
+05-04-2025,Apr-25,Salary,EMI,Fixed,Credit Card,1940,Income,5000,10000,5000,Sample Data
+06-04-2025,Apr-25,Salary,Food,Variable,Bank Transfer,1950,Income,5000,10000,5000,Sample Data
+07-04-2025,Apr-25,Salary,Rent,Fixed,UPI,1960,Income,5000,10000,5000,Sample Data
+08-04-2025,Apr-25,Salary,Travel,Variable,Cash,1970,Income,5000,10000,5000,Sample Data
+09-04-2025,Apr-25,Salary,Shopping,Fixed,Credit Card,1980,Income,5000,10000,5000,Sample Data
+10-04-2025,Apr-25,Salary,EMI,Variable,Bank Transfer,1990,Income,5000,10000,5000,Sample Data
